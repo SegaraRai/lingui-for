@@ -113,7 +113,7 @@ msgstr "All locales loaded at init, activate() only"
 msgid "All locales preloaded at init"
 msgstr "All locales preloaded at init"
 
-#: src/lib/app/PlaygroundNav.svelte:22
+#: src/lib/app/PlaygroundNav.svelte:24
 #: src/routes/playground/+page.svelte:8
 #: src/routes/playground/basic/+page.svelte:22
 msgid "Basic"
@@ -131,7 +131,7 @@ msgstr "Child component with its own fixed i18n context"
 msgid "Choose a language with the switcher in the header. The server stores your preference in a cookie so new routes keep the same locale."
 msgstr "Choose a language with the switcher in the header. The server stores your preference in a cookie so new routes keep the same locale."
 
-#: src/lib/app/PlaygroundNav.svelte:67
+#: src/lib/app/PlaygroundNav.svelte:59
 #: src/routes/playground/+page.svelte:38
 #: src/routes/playground/components/+page.svelte:16
 msgid "Components"
@@ -249,7 +249,7 @@ msgstr "Explicit id from a Trans component."
 msgid "playground.ids.call"
 msgstr "Explicit id from t({...})."
 
-#: src/lib/app/PlaygroundNav.svelte:73
+#: src/lib/app/PlaygroundNav.svelte:66
 #: src/routes/playground/+page.svelte:44
 #: src/routes/playground/ids/+page.svelte:19
 msgid "Explicit ids"
@@ -322,19 +322,19 @@ msgstr "Imported review digest: <0/>"
 msgid "Increase"
 msgstr "Increase"
 
-#: src/lib/app/PlaygroundNav.svelte:100
+#: src/lib/app/PlaygroundNav.svelte:87
 #: src/routes/playground/+page.svelte:62
 #: src/routes/playground/init-isolated/+page.svelte:15
 msgid "Init: Isolated"
 msgstr "Init: Isolated"
 
-#: src/lib/app/PlaygroundNav.svelte:91
+#: src/lib/app/PlaygroundNav.svelte:80
 #: src/routes/playground/+page.svelte:56
 #: src/routes/playground/init-lazy/+page.svelte:32
 msgid "Init: Lazy"
 msgstr "Init: Lazy"
 
-#: src/lib/app/PlaygroundNav.svelte:82
+#: src/lib/app/PlaygroundNav.svelte:73
 #: src/routes/playground/+page.svelte:50
 #: src/routes/playground/init-preloaded/+page.svelte:33
 msgid "Init: Preloaded"
@@ -399,7 +399,7 @@ msgstr "Name"
 msgid "Open <0>Settings</0> to change your language or visit the <1>playground</1> for macro-specific checks."
 msgstr "Open <0>Settings</0> to change your language or visit the <1>playground</1> for macro-specific checks."
 
-#: src/lib/app/PlaygroundNav.svelte:16
+#: src/lib/app/PlaygroundNav.svelte:17
 msgid "Overview"
 msgstr "Overview"
 
@@ -413,7 +413,7 @@ msgstr "Pages and components call Lingui macros directly instead of pulling copy
 msgid "Playground"
 msgstr "Playground"
 
-#: src/lib/app/PlaygroundNav.svelte:10
+#: src/lib/app/PlaygroundNav.svelte:14
 msgid "Playground sections"
 msgstr "Playground sections"
 
@@ -435,7 +435,7 @@ msgstr "Preferences"
 msgid "Reactive"
 msgstr "Reactive"
 
-#: src/lib/app/PlaygroundNav.svelte:40
+#: src/lib/app/PlaygroundNav.svelte:38
 #: src/routes/playground/+page.svelte:20
 #: src/routes/playground/reactivity/+page.svelte:29
 msgid "Reactivity"
@@ -449,7 +449,7 @@ msgstr "Read the <0>settings page</0> and look for the <1>cookie-backed locale</
 msgid "Real app"
 msgstr "Real app"
 
-#: src/lib/app/PlaygroundNav.svelte:58
+#: src/lib/app/PlaygroundNav.svelte:52
 #: src/routes/playground/+page.svelte:32
 #: src/routes/playground/rich-text/+page.svelte:19
 msgid "Rich text"
@@ -565,7 +565,7 @@ msgstr "Switch languages from the header and the next route keeps the same local
 msgid "Switch the app locale using the header. The isolated widget below stays in English."
 msgstr "Switch the app locale using the header. The isolated widget below stays in English."
 
-#: src/lib/app/PlaygroundNav.svelte:49
+#: src/lib/app/PlaygroundNav.svelte:45
 #: src/routes/playground/+page.svelte:26
 #: src/routes/playground/syntax/+page.svelte:50
 msgid "Syntax"
