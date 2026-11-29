@@ -33,8 +33,8 @@ catalogs:
     "@lingui/react": ^6.12.0
     "@sveltejs/adapter-node": ^6.0.2
     "@sveltejs/kit": ^3.2.0
-    "@stillwind/cli": ^0.9.0
-    "@stillwind/integration": ^0.9.0
+    "@stillwind/cli": ^0.13.0
+    "@stillwind/integration": ^0.13.0
     "@sveltejs/vite-plugin-svelte": ^7.3.1
     "@types/babel__core": ^7.20.5
     "@types/babel__traverse": ^7.28.0
@@ -49,7 +49,7 @@ catalogs:
     playwright: ^1.65.0
     react: ^19.3.1
     react-dom: ^19.3.1
-    stillwind: ^0.9.0
+    stillwind: ^0.13.0
     svelte: ^5.57.3
     svelte-check: ^4.7.8
     typescript: ^6.0.3
