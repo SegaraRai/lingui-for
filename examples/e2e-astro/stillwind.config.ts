@@ -9,6 +9,12 @@ export default defineConfig({
       exclude: ["src/pages/interpolation.astro"],
       lint: {
         extends: [lintPresets.recommended],
+        rules: {
+          "conflicting-utilities": {
+            // daisyUI expects these base classes with modifiers such as `btn-outline`
+            ignoredUtilities: ["btn", "join"],
+          },
+        },
       },
     },
   ],

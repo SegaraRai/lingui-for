@@ -10,7 +10,7 @@
     <div {...style("space-y-5")}>
       <p
         {...style(
-          "text-primary text-sm font-semibold tracking-[0.3em] uppercase",
+          "text-sm text-primary font-semibold tracking-[0.3em] uppercase",
         )}
       >
         {$t`Real app`}
@@ -18,7 +18,7 @@
       <h1 {...style("font-black text-5xl/tight md:text-7xl/tight")}>
         {$t`Lingui in a small SvelteKit application`}
       </h1>
-      <p {...style("text-base-content/80 text-lg md:text-xl")}>
+      <p {...style("text-lg text-base-content/80 md:text-xl")}>
         {$t`This example keeps locale state in a real app shell and moves library verification into isolated playground routes.`}
       </p>
       <p {...style("text-base text-base-content/80 md:text-lg")}>
@@ -37,7 +37,7 @@
     <div {...style("card-body gap-3")}>
       <p
         {...style(
-          "text-secondary text-xs font-semibold tracking-[0.25em] uppercase",
+          "text-xs text-secondary font-semibold tracking-[0.25em] uppercase",
         )}
       >
         {$t`Locale session`}
@@ -54,7 +54,7 @@
     <div {...style("card-body gap-3")}>
       <p
         {...style(
-          "text-secondary text-xs font-semibold tracking-[0.25em] uppercase",
+          "text-xs text-secondary font-semibold tracking-[0.25em] uppercase",
         )}
       >
         {$t`Direct usage`}
@@ -71,7 +71,7 @@
     <div {...style("card-body gap-3")}>
       <p
         {...style(
-          "text-secondary text-xs font-semibold tracking-[0.25em] uppercase",
+          "text-xs text-secondary font-semibold tracking-[0.25em] uppercase",
         )}
       >
         {$t`Playground`}

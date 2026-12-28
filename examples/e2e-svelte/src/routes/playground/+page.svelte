@@ -78,7 +78,7 @@
         <div {...style("card-body gap-3")}>
           <p
             {...style(
-              "text-secondary text-xs font-semibold tracking-[0.25em] uppercase",
+              "text-xs text-secondary font-semibold tracking-[0.25em] uppercase",
             )}
           >
             {section.eyebrow}

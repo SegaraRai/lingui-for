@@ -11,7 +11,7 @@ interface Props {
 const { control } = Astro.props;
 
 const field = style(
-  "h-9 px-3 text-panel-label text-sm bg-panel rounded-lg border border-panel-field-border",
+  "h-9 px-3 text-sm text-panel-label bg-panel rounded-lg border border-panel-field-border",
 );
 ---
 
@@ -56,7 +56,7 @@ const field = style(
       type="button"
       name={control.id}
       {...style(
-        "px-3 py-1.5 text-panel-label text-sm rounded-lg border border-panel-field-border transition-colors",
+        "px-3 py-1.5 text-sm text-panel-label rounded-lg border border-panel-field-border transition-colors",
         "aria-pressed:text-panel-strong aria-pressed:bg-panel-selected",
       )}
     >

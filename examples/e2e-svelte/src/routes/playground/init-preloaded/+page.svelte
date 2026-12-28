@@ -27,7 +27,7 @@
   <div {...style("card-body gap-5")}>
     <p
       {...style(
-        "text-primary text-sm font-semibold tracking-[0.3em] uppercase",
+        "text-sm text-primary font-semibold tracking-[0.3em] uppercase",
       )}
     >
       {$t`Init: Preloaded`}
@@ -38,7 +38,7 @@
     <p {...style("text-base-content/80")}>
       {$t`This component calls setupI18n with all locale messages upfront. Switching only requires activate() - no load() call.`}
     </p>
-    <p {...style("text-base-content/60 text-sm")}>
+    <p {...style("text-sm text-base-content/60")}>
       {$t`This widget has its own i18n context, independent of the app locale.`}
     </p>
 
