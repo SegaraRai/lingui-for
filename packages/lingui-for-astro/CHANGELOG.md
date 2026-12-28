@@ -1,5 +1,14 @@
 # lingui-for-astro
 
+## 0.7.4
+
+### Patch Changes
+
+- Fix the `vite` peer dependency range. The published packages required the alias `npm:@voidzero-dev/vite-plus-core@1.6.0`; they now accept `vite` `>=3` again.
+
+- Updated dependencies:
+  - @lingui-for/framework-core@0.7.4
+
 ## 0.7.3
 
 ### Patch Changes

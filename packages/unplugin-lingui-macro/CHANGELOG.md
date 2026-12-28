@@ -1,5 +1,11 @@
 # unplugin-lingui-macro
 
+## 0.5.2
+
+### Patch Changes
+
+- Fix the `vite` peer dependency range. The published packages required the alias `npm:@voidzero-dev/vite-plus-core@1.6.0`; they now accept `vite` `>=3` again.
+
 ## 0.5.1
 
 ### Patch Changes
