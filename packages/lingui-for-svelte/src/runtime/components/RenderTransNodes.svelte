@@ -12,7 +12,9 @@
   } = $props();
 </script>
 
-{#each nodes as node, index (typeof node === "string" ? `text:${index}` : node.key)}
+{#each
+  nodes as node, index (typeof node === "string" ? `text:${index}` : node.key)
+}
   {#if typeof node === "string"}
     {node}
   {:else}

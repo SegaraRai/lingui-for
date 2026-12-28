@@ -123,6 +123,7 @@
     "dedent": "catalog:",
     "typescript": "catalog:",
     "unplugin-markup-import": "workspace:*",
+    "vite": "catalog:",
     "vite-plus": "catalog:"
   },
   "peerDependencies": {

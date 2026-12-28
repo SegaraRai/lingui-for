@@ -29,9 +29,9 @@
   // lingui-set context="e2e-cross-block" comment="Svelte E2E directive crossing script" idPrefix="e2e."
 </script>
 
-<Trans id="svelte-cross-block"
-  >Svelte directive inherited across the script boundary.</Trans
->
+<Trans id="svelte-cross-block">
+  Svelte directive inherited across the script boundary.
+</Trans>
 <!-- lingui-reset -->
 
 {#snippet syntaxChip(text: string)}
@@ -57,11 +57,12 @@
     </p>
     <p>{directiveMessage}</p>
     <p>{namedPlaceholder}</p>
-    <Trans
-      >Svelte named component placeholder: {ph({
+    <Trans>
+      Svelte named component placeholder:
+      {ph({
         ownerName: syntaxOwner,
-      })}.</Trans
-    >
+      })}.
+    </Trans>
 
     <div {...style("grid gap-4 lg:grid-cols-[minmax(0,1fr)_auto]")}>
       <label {...style("gap-2")}>

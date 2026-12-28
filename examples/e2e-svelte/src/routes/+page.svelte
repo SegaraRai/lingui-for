@@ -24,8 +24,8 @@
       <p {...style("text-base text-base-content/80 md:text-lg")}>
         <Trans>
           Open <a href="/settings" class="link link-primary">Settings</a> to
-          change your language or visit the <strong>playground</strong> for macro-specific
-          checks.
+          change your language or visit the <strong>playground</strong> for
+          macro-specific checks.
         </Trans>
       </p>
     </div>

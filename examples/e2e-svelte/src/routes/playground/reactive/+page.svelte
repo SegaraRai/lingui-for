@@ -42,7 +42,8 @@
           bind:value={reactiveState.name}
           {...style("input")}
           oninput={(event) =>
-            setReactiveName((event.currentTarget as HTMLInputElement).value)}
+            setReactiveName((event.currentTarget as HTMLInputElement).value)
+          }
         />
       </label>
       <label {...style("gap-2")}>

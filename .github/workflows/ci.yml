@@ -88,9 +88,8 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.23.1
         with:
-          node-version-file: ".node-version"
           cache: false
           run-install: false
 
@@ -127,9 +126,8 @@ jobs:
 
       - run: cargo test
 
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.23.1
         with:
-          node-version-file: ".node-version"
           cache: true
 
       - run: vp install
@@ -169,9 +167,8 @@ jobs:
           name: ${{ env.WASM_PACKAGE_ARTIFACT_NAME }}
           path: shared/lingui-analyzer-wasm/dist
 
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.23.1
         with:
-          node-version-file: ".node-version"
           cache: true
 
       - run: vp install
@@ -234,9 +231,8 @@ jobs:
           tar -xf built-repository.tar
           rm built-repository.tar
 
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.23.1
         with:
-          node-version-file: ".node-version"
           cache: true
 
       - run: vp run check
@@ -312,7 +308,7 @@ jobs:
             echo "compatibility: installing vite-plus"
             curl -fsSL --connect-timeout 5 --max-time 15 https://viteplus.dev/install.sh | bash
             export PATH="$HOME/.local/share/vite-plus/bin:$PATH"
-            vp env use "$(cat .node-version)"
+            vp env on
             echo "compatibility: installing dependencies"
             vp install
             echo "compatibility: running test:compat"
@@ -355,7 +351,7 @@ jobs:
       contents: read
 
     steps:
-      - uses: actions/github-script@v8.0.0
+      - uses: actions/github-script@v9.0.0
         env:
           TRANSFER_ARTIFACT_NAMES: |
             ${{ env.BUILT_REPOSITORY_ARTIFACT_NAME }}
@@ -407,4 +403,4 @@ jobs:
           persist-credentials: false
 
       - name: Spell Check Repo
-        uses: crate-ci/typos@v1.50.1
+        uses: crate-ci/typos@v1.53.0
