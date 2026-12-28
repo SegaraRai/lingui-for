@@ -23,7 +23,6 @@ package.json @SegaraRai
 /Cargo.lock @SegaraRai
 /pnpm-lock.yaml @SegaraRai
 /pnpm-workspace.yaml @SegaraRai
-/.node-version @SegaraRai
 
 # License files that the packages publish.
 LICENSE @SegaraRai

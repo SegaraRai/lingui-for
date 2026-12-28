@@ -56,7 +56,7 @@ const sectionHeader = style("px-5 py-3 border-panel-border border-b");
                 data-value={item.value}
               >
                 <div {...style("text-sm font-semibold")}>{item.label}</div>
-                <div {...style("mt-1 max-w-52 text-panel-label text-xs/5")}>
+                <div {...style("mt-1 max-w-52 text-xs/5 text-panel-label")}>
                   {item.description}
                 </div>
               </button>
@@ -80,7 +80,7 @@ const sectionHeader = style("px-5 py-3 border-panel-border border-b");
               <div {...style("text-base text-panel-strong font-semibold")}>
                 {item.label}
               </div>
-              <div {...style("mt-1 text-panel-label text-sm/6")}>
+              <div {...style("mt-1 text-sm/6 text-panel-label")}>
                 {item.description}
               </div>
             </div>
@@ -133,7 +133,7 @@ const sectionHeader = style("px-5 py-3 border-panel-border border-b");
             >
               <a
                 {...style(
-                  "text-panel-accent text-sm font-medium hover:underline",
+                  "text-sm text-panel-accent font-medium hover:underline",
                 )}
                 href={item.href}
               >

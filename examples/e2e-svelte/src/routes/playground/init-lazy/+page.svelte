@@ -26,7 +26,7 @@
   <div {...style("card-body gap-5")}>
     <p
       {...style(
-        "text-primary text-sm font-semibold tracking-[0.3em] uppercase",
+        "text-sm text-primary font-semibold tracking-[0.3em] uppercase",
       )}
     >
       {$t`Init: Lazy`}
@@ -37,7 +37,7 @@
     <p {...style("text-base-content/80")}>
       {$t`This component starts with an empty setupI18n() and calls loadAndActivate on each switch. Only one locale is in memory at a time.`}
     </p>
-    <p {...style("text-base-content/60 text-sm")}>
+    <p {...style("text-sm text-base-content/60")}>
       {$t`This widget has its own i18n context, independent of the app locale.`}
     </p>
 

@@ -28,18 +28,22 @@
 >
   <div {...style("card-body gap-4")}>
     <p {...style("badge badge-outline badge-accent flex-none")}>
-      {{
-        volatile: $t`Volatile Svelte island`,
-        persisted: $t`Persisted Svelte island`,
-        "persisted-props": $t`Persisted-props Svelte island`,
-      }[mode]}
+      {
+        {
+          volatile: $t`Volatile Svelte island`,
+          persisted: $t`Persisted Svelte island`,
+          "persisted-props": $t`Persisted-props Svelte island`,
+        }[mode]
+      }
     </p>
     <p {...style("text-base-content/70")}>
-      {{
-        volatile: $t`This Svelte island remounts whenever the route or locale changes.`,
-        persisted: $t`This Svelte island uses transition:persist, so its counter survives while locale and page props still update.`,
-        "persisted-props": $t`This Svelte island uses transition:persist and transition:persist-props, so its counter survives but locale and page props stay frozen.`,
-      }[mode]}
+      {
+        {
+          volatile: $t`This Svelte island remounts whenever the route or locale changes.`,
+          persisted: $t`This Svelte island uses transition:persist, so its counter survives while locale and page props still update.`,
+          "persisted-props": $t`This Svelte island uses transition:persist and transition:persist-props, so its counter survives but locale and page props stay frozen.`,
+        }[mode]
+      }
     </p>
     <p data-testid={`svelte-${mode}`} {...style("text-base-content/70")}>
       {$t`Svelte props say ${pageLabel} in ${localeLabel}.`}

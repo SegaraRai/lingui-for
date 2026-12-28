@@ -9,7 +9,7 @@
   <div {...style("card-body gap-5")}>
     <p
       {...style(
-        "text-primary text-sm font-semibold tracking-[0.3em] uppercase",
+        "text-sm text-primary font-semibold tracking-[0.3em] uppercase",
       )}
     >
       {$t`Init: Isolated`}
@@ -20,7 +20,7 @@
     <p {...style("text-base-content/80")}>
       {$t`A child component can call setLinguiContext with its own i18n instance. Its subtree uses that context instead of the parent's.`}
     </p>
-    <p {...style("text-base-content/60 text-sm")}>
+    <p {...style("text-sm text-base-content/60")}>
       {$t`Switch the app locale using the header. The isolated widget below stays in English.`}
     </p>
 

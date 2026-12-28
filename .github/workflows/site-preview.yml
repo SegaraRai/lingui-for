@@ -50,9 +50,8 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.23.1
         with:
-          node-version-file: ".node-version"
           cache: false
           run-install: false
 
@@ -89,9 +88,8 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.23.1
         with:
-          node-version-file: ".node-version"
           cache: false
           run-install: false
 
@@ -102,7 +100,7 @@ jobs:
       - uses: actions/download-artifact@v8.0.2
         with:
           name: ${{ needs.resolve.outputs.artifact }}
-          path: ${{ runner.temp }}/site-preview/.cloudflare/output/v0/
+          path: ${{ runner.temp }}/site-preview/.cloudflare/output/v1/
           run-id: ${{ needs.resolve.outputs.run }}
           github-token: ${{ github.token }}
 
@@ -136,9 +134,8 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.23.1
         with:
-          node-version-file: ".node-version"
           cache: false
           run-install: false
 
@@ -169,9 +166,8 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.23.1
         with:
-          node-version-file: ".node-version"
           cache: false
           run-install: false
 

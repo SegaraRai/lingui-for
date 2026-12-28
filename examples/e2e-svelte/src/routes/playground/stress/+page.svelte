@@ -18,7 +18,7 @@
   <div {...style("card-body gap-5")}>
     <p
       {...style(
-        "text-primary text-sm font-semibold tracking-[0.3em] uppercase",
+        "text-sm text-primary font-semibold tracking-[0.3em] uppercase",
       )}
     >
       {$t`Stress`}

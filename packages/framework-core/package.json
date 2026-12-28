@@ -71,7 +71,7 @@
     "@types/babel__traverse": "catalog:",
     "@types/node": "catalog:",
     "dedent": "catalog:",
-    "rolldown-plugin-wasm": "^0.3.2",
+    "rolldown-plugin-wasm": "^0.3.3",
     "typescript": "catalog:",
     "vite-plus": "catalog:"
   },

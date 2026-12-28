@@ -59,7 +59,7 @@
 {#if PreviewComponent}
   <PreviewComponent {...values} />
 {:else}
-  <div {...style("text-panel-label text-sm")}>
+  <div {...style("text-sm text-panel-label")}>
     Preview component could not be resolved.
   </div>
 {/if}

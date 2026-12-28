@@ -15,46 +15,47 @@ catalogs:
   default:
     "@arethetypeswrong/core": ^0.18.5
     "@astrojs/check": 0.9.10
-    "@astrojs/node": ^11.1.12
-    "@astrojs/astro2tsx": ^0.1.4
-    "@astrojs/react": ^7.1.8
-    "@astrojs/svelte": ^9.1.5
-    "@babel/core": ^8.1.2
-    "@babel/generator": ^8.1.2
-    "@babel/traverse": ^8.1.2
-    "@babel/types": ^8.1.2
+    "@astrojs/node": ^11.2.2
+    "@astrojs/astro2tsx": ^0.1.6
+    "@astrojs/react": ^7.1.11
+    "@astrojs/svelte": ^9.1.7
+    "@babel/core": ^8.1.9
+    "@babel/generator": ^8.1.9
+    "@babel/traverse": ^8.1.8
+    "@babel/types": ^8.1.8
     "@jridgewell/trace-mapping": ^0.3.31
-    "@lingui/babel-plugin-lingui-macro": ^6.12.0
-    "@lingui/cli": ^6.12.0
-    "@lingui/conf": ^6.12.0
-    "@lingui/core": ^6.12.0
-    "@lingui/format-po": ^6.12.0
-    "@lingui/native-tools": ^0.2.0
-    "@lingui/react": ^6.12.0
-    "@sveltejs/adapter-node": ^6.0.2
-    "@sveltejs/kit": ^3.2.0
-    "@stillwind/cli": ^0.9.0
-    "@stillwind/integration": ^0.9.0
-    "@sveltejs/vite-plugin-svelte": ^7.3.1
+    "@lingui/babel-plugin-lingui-macro": ^6.13.0
+    "@lingui/cli": ^6.13.0
+    "@lingui/conf": ^6.13.0
+    "@lingui/core": ^6.13.0
+    "@lingui/format-po": ^6.13.0
+    "@lingui/native-tools": ^0.2.1
+    "@lingui/react": ^6.13.0
+    "@sveltejs/adapter-node": ^6.0.8
+    "@sveltejs/kit": ^3.7.0
+    "@stillwind/cli": ^0.20.1
+    "@stillwind/integration": ^0.20.1
+    "@sveltejs/vite-plugin-svelte": ^7.4.0
     "@types/babel__core": ^7.20.5
     "@types/babel__traverse": ^7.28.0
-    "@types/node": ^26.6.6
-    "@types/react": ^19.3.0
+    "@types/node": ^26.6.12
+    "@types/react": ^19.3.4
     "@types/react-dom": ^19.3.0
-    astro: ^7.4.11
-    cf: ^1.0.0-beta.29
+    astro: ^7.5.3
+    cf: ^1.0.0-rc.6
     astro-strip-whitespace: ^0.2.2
-    daisyui: ^5.7.50
+    daisyui: ^5.8.3
     dedent: ^1.7.2
-    playwright: ^1.65.0
+    playwright: ^1.66.1
     react: ^19.3.1
     react-dom: ^19.3.1
-    stillwind: ^0.9.0
-    svelte: ^5.57.3
-    svelte-check: ^4.7.8
+    stillwind: ^0.20.1
+    svelte: ^5.63.0
+    svelte-check: ^4.8.2
+    svelte2tsx: ^0.7.68
     typescript: ^6.0.3
-    vite: npm:@voidzero-dev/vite-plus-core@1.6.0
-    vite-plus: 1.6.0
+    vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
+    vite-plus: 1.12.0
 
   dep:
     "@babel/core": "^7.24.0 || ^8"
@@ -75,7 +76,7 @@ catalogs:
     rollup: "^3 || ^4"
     svelte: ^5
     unplugin: ^3
-    vite: npm:@voidzero-dev/vite-plus-core@1.6.0
+    vite: ">=3"
     webpack: "^4 || ^5"
 
 versioning:
@@ -109,26 +110,13 @@ minimumReleaseAgeExclude:
   - stillwind
   - "@tsrs/*"
   - tsrs
-  - "@voidzero-dev/vite-plus-core@1.6.0"
-  - "@voidzero-dev/vite-plus-darwin-arm64@1.6.0"
-  - "@voidzero-dev/vite-plus-darwin-x64@1.6.0"
-  - "@voidzero-dev/vite-plus-linux-arm64-gnu@1.6.0"
-  - "@voidzero-dev/vite-plus-linux-arm64-musl@1.6.0"
-  - "@voidzero-dev/vite-plus-linux-x64-gnu@1.6.0"
-  - "@voidzero-dev/vite-plus-linux-x64-musl@1.6.0"
-  - "@voidzero-dev/vite-plus-win32-arm64-msvc@1.6.0"
-  - "@voidzero-dev/vite-plus-win32-x64-msvc@1.6.0"
-  - vite-plus@1.6.0
 
 overrides:
   # @astrojs/language-server 2.17+ uses @astrojs/astro2tsx, which fails to parse HTML comment-only
   # interpolations nested in expressions (examples/e2e-astro/src/pages/interpolation.astro).
   # Remove this pin (and the exact @astrojs/check version) once astro2tsx handles them.
   "@astrojs/check>@astrojs/language-server": 2.16.16
+  # @astrojs/mdx 8.2 needs @astrojs/markdown-satteri 0.5, but Starlight 0.43 depends on 0.4.
+  # Remove this pin once Starlight uses 0.5.
+  "@astrojs/starlight>@astrojs/mdx": ~8.1.6
   vite@*: "catalog:"
-
-peerDependencyRules:
-  allowAny:
-    - vite
-  allowedVersions:
-    vite: "*"

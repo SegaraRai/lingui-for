@@ -42,7 +42,7 @@ async function pullRequestArtifact(): Promise<{
     } });`,
   );
   const artifact = path.join(root, "artifact");
-  const output = path.join(artifact, ".cloudflare/output/v0");
+  const output = path.join(artifact, ".cloudflare/output/v1");
   const assets = path.join(output, "workers/default/assets");
   await mkdir(assets, { recursive: true });
   await writeFile(
@@ -51,7 +51,7 @@ async function pullRequestArtifact(): Promise<{
   );
   await writeFile(path.join(assets, "_headers"), "/*\n  X-Robots-Tag: all\n");
   await writeFile(
-    path.join(output, "workers/default/config.json"),
+    path.join(output, "workers/default/worker.config.json"),
     '{"name":"lingui-for-docs","domains":["lingui-for.roundtrip.dev"]}',
   );
   await writeFile(

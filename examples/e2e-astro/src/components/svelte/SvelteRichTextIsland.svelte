@@ -61,4 +61,6 @@
 </section>
 
 {#snippet textSummary()}<span>plain text</span>{/snippet}
-{#snippet htmlSummary()}<span><em>highlighted markup</em></span>{/snippet}
+{#snippet htmlSummary()}
+  <span><em>highlighted markup</em></span>
+{/snippet}

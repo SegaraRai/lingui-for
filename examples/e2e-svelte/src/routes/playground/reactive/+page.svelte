@@ -23,7 +23,7 @@
   <div {...style("card-body gap-5")}>
     <p
       {...style(
-        "text-primary text-sm font-semibold tracking-[0.3em] uppercase",
+        "text-sm text-primary font-semibold tracking-[0.3em] uppercase",
       )}
     >
       {$t`Reactive`}
@@ -42,7 +42,8 @@
           bind:value={reactiveState.name}
           {...style("input")}
           oninput={(event) =>
-            setReactiveName((event.currentTarget as HTMLInputElement).value)}
+            setReactiveName((event.currentTarget as HTMLInputElement).value)
+          }
         />
       </label>
       <label {...style("gap-2")}>

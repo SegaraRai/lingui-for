@@ -23,6 +23,7 @@
     "daisyui": "catalog:",
     "playwright": "catalog:",
     "svelte-check": "catalog:",
+    "svelte2tsx": "catalog:",
     "typescript": "catalog:",
     "unplugin-lingui-macro": "workspace:*",
     "vite": "catalog:",

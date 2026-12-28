@@ -18,7 +18,7 @@
 <div {...style("rounded-box space-y-1 p-4 text-sm bg-base-200")}>
   <p
     {...style(
-      "text-base-content/60 text-xs font-semibold tracking-widest uppercase",
+      "text-xs text-base-content/60 font-semibold tracking-widest uppercase",
     )}
   >
     {$t`Isolated widget (always English)`}

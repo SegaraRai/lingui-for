@@ -13,7 +13,7 @@
   <div {...style("card-body gap-5")}>
     <p
       {...style(
-        "text-primary text-sm font-semibold tracking-[0.3em] uppercase",
+        "text-sm text-primary font-semibold tracking-[0.3em] uppercase",
       )}
     >
       {$t`Rich text`}
@@ -28,17 +28,16 @@
     <div {...style("space-y-4 text-lg")}>
       <p>
         <Trans>
-          Read the <a class="link link-primary" href="/settings"
-            >settings page</a
-          >
-          and look for the{" "}
+          Read the
+          <a class="link link-primary" href="/settings">settings page</a> and
+          look for the{" "}
           <InlineBadge tone="warm">cookie-backed locale</InlineBadge> behavior.
         </Trans>
       </p>
       <p>
         <Trans>
-          Rich text can keep <strong>semantic emphasis</strong> while still using
-          Lingui's message extraction flow.
+          Rich text can keep <strong>semantic emphasis</strong> while still
+          using Lingui's message extraction flow.
         </Trans>
       </p>
       <p>
@@ -69,4 +68,6 @@
 </section>
 
 {#snippet textSummary()}<span>plain text</span>{/snippet}
-{#snippet htmlSummary()}<span><em>highlighted markup</em></span>{/snippet}
+{#snippet htmlSummary()}
+  <span><em>highlighted markup</em></span>
+{/snippet}

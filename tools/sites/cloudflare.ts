@@ -49,14 +49,12 @@ export async function writeInitialBuild(
       recursive: true,
     },
   );
-  await writeRootConfig(
-    destination,
-    {
-      accountId: output.rootConfig.accountId,
-      complianceRegion: output.rootConfig.complianceRegion,
-    },
-    { mode: output.rootConfig.buildContext.mode, isPreview: false },
-  );
+  const { settings, buildContext } = output.rootConfig;
+  await writeRootConfig({
+    root: destination,
+    ...(settings === undefined ? {} : { settings }),
+    buildContext: { mode: buildContext.mode, isPreview: false },
+  });
 }
 
 /**
@@ -73,14 +71,11 @@ export async function writeSiteBuild(
     mode: deployment,
     isPreview: deployment === "preview",
   };
-  const { result } = await loadAndParseConfig(
+  const { config } = await loadAndParseConfig(
     path.join(root, `apps/${site}/cloudflare.config.ts`),
     context,
   );
-  if (!result.success) {
-    throw result.error;
-  }
-  const { worker, accountId, complianceRegion } = result.data;
+  const { worker, accountId, complianceRegion } = config;
   if (!worker || worker.entrypoint) {
     throw new Error("Site deployments require an assets-only Worker");
   }
@@ -94,14 +89,11 @@ export async function writeSiteBuild(
     root: output,
     config: worker,
   });
-  await writeRootConfig(
-    output,
-    {
-      accountId,
-      complianceRegion,
-    },
-    context,
-  );
+  await writeRootConfig({
+    root: output,
+    settings: { accountId, complianceRegion },
+    buildContext: context,
+  });
   await readBuildOutput(output);
 }
 
@@ -120,7 +112,7 @@ export async function writePullRequestBuild(
 ): Promise<void> {
   const assets = path.join(
     artifact,
-    ".cloudflare/output/v0/workers/default/assets",
+    ".cloudflare/output/v1/workers/default/assets",
   );
   const expected = path.join(
     await realpath(artifact),

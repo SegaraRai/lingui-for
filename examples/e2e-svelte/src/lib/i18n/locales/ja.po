@@ -64,7 +64,7 @@ msgid "{role, select, female {She approves the locale switch.} other {They appro
 msgstr "{role, select, female {彼女はロケール切り替えを承認しました。} other {彼らはロケール切り替えを承認しました。}}"
 
 #. placeholder {0}: highlightedQueue.length
-#: src/routes/playground/rich-text/+page.svelte:57
+#: src/routes/playground/rich-text/+page.svelte:56
 msgid "<0>The current locale review can summarize nested details such as</0> <1><2><3>{0} highlighted queue items</3>, plus</2><4>the selected region {selectedRegion}.</4></1>"
 msgstr "<0>現在のロケールレビューでは、次のような詳細を要約できます</0> <1><2><3>{0} 件の注目キュー項目</3>と</2><4>選択中のリージョン {selectedRegion}。</4></1>"
 
@@ -113,13 +113,13 @@ msgstr "すべてのロケールを初期化時にロードし、activate() の�
 msgid "All locales preloaded at init"
 msgstr "すべてのロケールを初期化時に事前ロードする"
 
-#: src/lib/app/PlaygroundNav.svelte:22
+#: src/lib/app/PlaygroundNav.svelte:24
 #: src/routes/playground/+page.svelte:8
 #: src/routes/playground/basic/+page.svelte:22
 msgid "Basic"
 msgstr "基本"
 
-#: src/routes/playground/syntax/+page.svelte:93
+#: src/routes/playground/syntax/+page.svelte:94
 msgid "Bump revision"
 msgstr "リビジョンを増やす"
 
@@ -131,13 +131,13 @@ msgstr "独自の固定 i18n コンテキストを持つ子コンポーネント
 msgid "Choose a language with the switcher in the header. The server stores your preference in a cookie so new routes keep the same locale."
 msgstr "ヘッダーの切り替えで言語を選べます。サーバーがクッキーに設定を保存するので、別のルートに移動しても同じロケールが維持されます。"
 
-#: src/lib/app/PlaygroundNav.svelte:67
+#: src/lib/app/PlaygroundNav.svelte:59
 #: src/routes/playground/+page.svelte:38
 #: src/routes/playground/components/+page.svelte:16
 msgid "Components"
 msgstr "コンポーネント"
 
-#: src/routes/playground/reactive/+page.svelte:49
+#: src/routes/playground/reactive/+page.svelte:50
 msgid "Count"
 msgstr "カウント"
 
@@ -178,12 +178,12 @@ msgstr "現在のデモ値"
 msgid "Current language"
 msgstr "現在の言語"
 
-#: src/routes/playground/reactive/+page.svelte:87
+#: src/routes/playground/reactive/+page.svelte:88
 msgid "Current status"
 msgstr "現在の状態"
 
 #: src/routes/playground/components/+page.svelte:31
-#: src/routes/playground/reactive/+page.svelte:65
+#: src/routes/playground/reactive/+page.svelte:66
 msgid "Decrease"
 msgstr "減らす"
 
@@ -249,22 +249,22 @@ msgstr "Trans コンポーネントからの明示的な id。"
 msgid "playground.ids.call"
 msgstr "t({...}) からの明示的な id。"
 
-#: src/lib/app/PlaygroundNav.svelte:73
+#: src/lib/app/PlaygroundNav.svelte:66
 #: src/routes/playground/+page.svelte:44
 #: src/routes/playground/ids/+page.svelte:19
 msgid "Explicit ids"
 msgstr "明示的な id"
 
-#: src/routes/playground/syntax/+page.svelte:74
+#: src/routes/playground/syntax/+page.svelte:75
 msgid "Filter playground syntax examples"
 msgstr "プレイグラウンドの構文例を絞り込む"
 
-#: src/routes/playground/syntax/+page.svelte:116
+#: src/routes/playground/syntax/+page.svelte:117
 msgid "Filter text: (empty)"
 msgstr "フィルタ文字列: （未入力）"
 
 #. placeholder {0}: syntaxState.query
-#: src/routes/playground/syntax/+page.svelte:114
+#: src/routes/playground/syntax/+page.svelte:115
 msgid "Filter text: {0}"
 msgstr "フィルタ文字列: {0}"
 
@@ -272,7 +272,7 @@ msgstr "フィルタ文字列: {0}"
 msgid "Focused routes for library verification"
 msgstr "ライブラリ検証に絞ったルート"
 
-#: src/routes/playground/syntax/+page.svelte:90
+#: src/routes/playground/syntax/+page.svelte:91
 msgid "Force a keyed subtree refresh"
 msgstr "キー付きサブツリーを更新する"
 
@@ -313,28 +313,28 @@ msgstr "アイドル"
 msgid "Immediate translation in markup."
 msgstr "マークアップ内でそのまま翻訳する例。"
 
-#: src/routes/playground/rich-text/+page.svelte:45
+#: src/routes/playground/rich-text/+page.svelte:44
 msgid "Imported review digest: <0/>"
 msgstr "取り込み済みレビュー要約: <0/>"
 
 #: src/routes/playground/components/+page.svelte:38
-#: src/routes/playground/reactive/+page.svelte:72
+#: src/routes/playground/reactive/+page.svelte:73
 msgid "Increase"
 msgstr "増やす"
 
-#: src/lib/app/PlaygroundNav.svelte:100
+#: src/lib/app/PlaygroundNav.svelte:87
 #: src/routes/playground/+page.svelte:62
 #: src/routes/playground/init-isolated/+page.svelte:15
 msgid "Init: Isolated"
 msgstr "初期化: 独立"
 
-#: src/lib/app/PlaygroundNav.svelte:91
+#: src/lib/app/PlaygroundNav.svelte:80
 #: src/routes/playground/+page.svelte:56
 #: src/routes/playground/init-lazy/+page.svelte:32
 msgid "Init: Lazy"
 msgstr "初期化: 遅延"
 
-#: src/lib/app/PlaygroundNav.svelte:82
+#: src/lib/app/PlaygroundNav.svelte:73
 #: src/routes/playground/+page.svelte:50
 #: src/routes/playground/init-preloaded/+page.svelte:33
 msgid "Init: Preloaded"
@@ -357,12 +357,12 @@ msgstr "日本語"
 msgid "Keeps explicit-id coverage available without turning the whole app into test code."
 msgstr "アプリ全体をテストコード化せずに、明示的 id の確認だけを残します。"
 
-#: src/routes/playground/syntax/+page.svelte:140
+#: src/routes/playground/syntax/+page.svelte:141
 msgid "Keyed block example"
 msgstr "キー付きブロックの例"
 
 #. placeholder {0}: syntaxState.revision
-#: src/routes/playground/syntax/+page.svelte:141
+#: src/routes/playground/syntax/+page.svelte:142
 msgid "Keyed subtree revision {0}"
 msgstr "キー付きサブツリーのリビジョン {0}"
 
@@ -399,7 +399,7 @@ msgstr "名前"
 msgid "Open <0>Settings</0> to change your language or visit the <1>playground</1> for macro-specific checks."
 msgstr "<0>設定</0>で言語を変えるか、<1>プレイグラウンド</1>でマクロ固有の確認を行ってください。"
 
-#: src/lib/app/PlaygroundNav.svelte:16
+#: src/lib/app/PlaygroundNav.svelte:17
 msgid "Overview"
 msgstr "概要"
 
@@ -413,7 +413,7 @@ msgstr "ページやコンポーネントは中央のメッセージファイル
 msgid "Playground"
 msgstr "プレイグラウンド"
 
-#: src/lib/app/PlaygroundNav.svelte:10
+#: src/lib/app/PlaygroundNav.svelte:14
 msgid "Playground sections"
 msgstr "プレイグラウンドのセクション"
 
@@ -435,7 +435,7 @@ msgstr "設定"
 msgid "Reactive"
 msgstr "リアクティブ"
 
-#: src/lib/app/PlaygroundNav.svelte:40
+#: src/lib/app/PlaygroundNav.svelte:38
 #: src/routes/playground/+page.svelte:20
 #: src/routes/playground/reactivity/+page.svelte:29
 msgid "Reactivity"
@@ -449,18 +449,18 @@ msgstr "<0>設定ページ</0>を開いて、<1>クッキーで保持される�
 msgid "Real app"
 msgstr "実アプリ"
 
-#: src/lib/app/PlaygroundNav.svelte:58
+#: src/lib/app/PlaygroundNav.svelte:52
 #: src/routes/playground/+page.svelte:32
 #: src/routes/playground/rich-text/+page.svelte:19
 msgid "Rich text"
 msgstr "リッチテキスト"
 
-#: src/routes/playground/rich-text/+page.svelte:39
+#: src/routes/playground/rich-text/+page.svelte:38
 msgid "Rich text can keep <0>semantic emphasis</0> while still using Lingui's message extraction flow."
 msgstr "リッチテキストでも<0>意味のある強調</0>を保ったまま、Lingui のメッセージ抽出フローを使えます。"
 
 #. placeholder {0}: index + 1
-#: src/routes/playground/syntax/+page.svelte:124
+#: src/routes/playground/syntax/+page.svelte:125
 msgid "Row {0}: {item}"
 msgstr "行 {0}: {item}"
 
@@ -481,7 +481,7 @@ msgstr "スクリプトの直接固定リアクティビティ。"
 msgid "Script value: {0}"
 msgstr "スクリプトの値: {0}"
 
-#: src/routes/playground/syntax/+page.svelte:68
+#: src/routes/playground/syntax/+page.svelte:69
 msgid "Search examples"
 msgstr "例を検索"
 
@@ -517,11 +517,11 @@ msgstr "スニペットバッジ"
 msgid "Snippet item: {text}"
 msgstr "スニペット項目: {text}"
 
-#: src/routes/playground/syntax/+page.svelte:102
+#: src/routes/playground/syntax/+page.svelte:103
 msgid "Status summary: active"
 msgstr "状態サマリー: アクティブ"
 
-#: src/routes/playground/syntax/+page.svelte:101
+#: src/routes/playground/syntax/+page.svelte:102
 msgid "Status summary: idle"
 msgstr "状態サマリー: アイドル"
 
@@ -565,7 +565,7 @@ msgstr "ヘッダーから言語を切り替えると、次のルートでも同
 msgid "Switch the app locale using the header. The isolated widget below stays in English."
 msgstr "ヘッダーからアプリのロケールを切り替えます。下の独立したウィジェットは常に英語のままです。"
 
-#: src/lib/app/PlaygroundNav.svelte:49
+#: src/lib/app/PlaygroundNav.svelte:45
 #: src/routes/playground/+page.svelte:26
 #: src/routes/playground/syntax/+page.svelte:50
 msgid "Syntax"
@@ -605,11 +605,11 @@ msgstr "メインのアプリでは通常、明示的な id を使いません�
 msgid "The server remembers your preferred language"
 msgstr "サーバーが選択した言語を記憶する"
 
-#: src/routes/playground/syntax/+page.svelte:110
+#: src/routes/playground/syntax/+page.svelte:111
 msgid "The syntax playground is active."
 msgstr "構文プレイグラウンドはアクティブです。"
 
-#: src/routes/playground/syntax/+page.svelte:108
+#: src/routes/playground/syntax/+page.svelte:109
 msgid "The syntax playground is idle."
 msgstr "構文プレイグラウンドはアイドルです。"
 
@@ -629,7 +629,7 @@ msgstr "この例ではロケールステートを実際のアプリシェルに
 msgid "This line follows the app locale."
 msgstr "この行はアプリのロケールに従います。"
 
-#: src/routes/playground/syntax/+page.svelte:73
+#: src/routes/playground/syntax/+page.svelte:74
 msgid "This placeholder comes from $t inside an attribute"
 msgstr "このプレースホルダーは属性内の $t から来ています"
 
@@ -667,7 +667,7 @@ msgstr "このウィジェットは独自の i18n コンテキストを持ち、
 msgid "Toggle locale"
 msgstr "ロケールを切り替える"
 
-#: src/routes/playground/syntax/+page.svelte:85
+#: src/routes/playground/syntax/+page.svelte:86
 msgid "Toggle mode"
 msgstr "モードを切り替える"
 
@@ -675,19 +675,19 @@ msgstr "モードを切り替える"
 msgid "Toggle role"
 msgstr "役割を切り替える"
 
-#: src/routes/playground/reactive/+page.svelte:79
+#: src/routes/playground/reactive/+page.svelte:80
 msgid "Toggle status"
 msgstr "状態を切り替える"
 
-#: src/routes/playground/syntax/+page.svelte:82
+#: src/routes/playground/syntax/+page.svelte:83
 msgid "Toggle the status branch"
 msgstr "状態分岐を切り替える"
 
-#: src/routes/playground/rich-text/+page.svelte:51
+#: src/routes/playground/rich-text/+page.svelte:50
 msgid "Translation previews can show <0/> and <1/> in the same sentence."
 msgstr "翻訳プレビューでは、同じ文の中に <0/> と <1/> を表示できます。"
 
-#: src/routes/playground/syntax/+page.svelte:72
+#: src/routes/playground/syntax/+page.svelte:73
 msgid "Type to filter syntax examples"
 msgstr "入力して構文例を絞り込む"
 

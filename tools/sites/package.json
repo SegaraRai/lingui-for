@@ -5,8 +5,8 @@
   "description": "Static site preparation and Cloudflare deployments for the docs.",
   "type": "module",
   "devDependencies": {
-    "@cloudflare/build-output-utils": "^0.9.12",
-    "@cloudflare/config": "^0.32.0",
+    "@cloudflare/build-output-utils": "^1.0.5",
+    "@cloudflare/config": "^1.3.1",
     "@types/node": "catalog:",
     "cf": "catalog:",
     "typescript": "catalog:",
