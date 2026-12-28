@@ -1,5 +1,11 @@
 # unplugin-markup-import
 
+## 0.2.4
+
+### Patch Changes
+
+- Fix the `vite` peer dependency range. The published packages required the alias `npm:@voidzero-dev/vite-plus-core@1.6.0`; they now accept `vite` `>=3` again.
+
 ## 0.2.3
 
 ### Patch Changes
