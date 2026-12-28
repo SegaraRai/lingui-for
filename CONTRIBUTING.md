@@ -168,7 +168,7 @@ start **Actions → Sites → Run workflow** on `stable` if automation advances 
 it to the URL in the table above. `SITE_DEPLOYMENT` selects `preview` or `production`.
 [tools/sites](./tools/sites) checks the URLs in the build, copies the static assets without
 source maps and build metadata, and writes Cloudflare Build Output under
-`.deploy/docs/.cloudflare/output/v0/` from
+`.deploy/docs/.cloudflare/output/v1/` from
 [apps/docs/cloudflare.config.ts](./apps/docs/cloudflare.config.ts). Preview builds send
 `X-Robots-Tag: noindex` and block crawlers in `robots.txt`. The deploy job downloads the checked
 Build Output and runs `cf` with `--prebuilt`, so it does not build application code. Only that
