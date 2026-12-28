@@ -16,11 +16,11 @@
 <h1>{$t`Hello ${subject}`}</h1>
 <p>{directiveMessage}</p>
 <p>{namedPlaceholder}</p>
-<Trans id="cross-block"
-  >Compatibility directive inherited from Svelte script.</Trans
->
+<Trans id="cross-block">
+  Compatibility directive inherited from Svelte script.
+</Trans>
 <!-- lingui-reset -->
-<Trans
-  >Named compatibility component subject: {ph({ subjectName: subject })}.</Trans
->
+<Trans>
+  Named compatibility component subject: {ph({ subjectName: subject })}.
+</Trans>
 <Trans>Build <strong>SvelteKit</strong> compatibility.</Trans>

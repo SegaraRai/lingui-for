@@ -16,8 +16,6 @@
 
 <!-- docs-snippet:start -->
 <p>
-  <Trans>
-    Say hello to <strong>{name}</strong>.
-  </Trans>
+  <Trans>Say hello to <strong>{name}</strong>.</Trans>
 </p>
 <!-- docs-snippet:end -->

@@ -28,9 +28,9 @@
     <nav {...style("flex px-2 flex-1 flex-wrap items-center gap-2")}>
       <a {...style("btn btn-ghost btn-sm")} href="/">{$t`Home`}</a>
       <a {...style("btn btn-ghost btn-sm")} href="/settings">{$t`Settings`}</a>
-      <a {...style("btn btn-ghost btn-sm")} href="/playground"
-        >{$t`Playground`}</a
-      >
+      <a {...style("btn btn-ghost btn-sm")} href="/playground">
+        {$t`Playground`}
+      </a>
     </nav>
     <LanguageSwitcher {locale} />
   </header>

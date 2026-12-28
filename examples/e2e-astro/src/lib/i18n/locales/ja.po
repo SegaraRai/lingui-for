@@ -88,7 +88,7 @@ msgstr "{count, plural, one {# 件の Svelte 例} other {# 件の Svelte 例}}"
 msgid "{count} React clicks"
 msgstr "{count} 回の React クリック"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:59
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:63
 msgid "{count} Svelte clicks"
 msgstr "{count} 回の Svelte クリック"
 
@@ -390,7 +390,7 @@ msgid "Imported review digest: <0/>"
 msgstr "取り込み済みレビュー要約: <0/>"
 
 #: src/components/react/ReactTransitionCounterIsland.tsx:57
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:53
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:57
 msgid "Increment"
 msgstr "増やす"
 
@@ -528,7 +528,7 @@ msgstr "永続化されたアイランドは、新しいロケールを反映し
 msgid "Persisted React island"
 msgstr "永続化された React アイランド"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:33
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:34
 msgid "Persisted Svelte island"
 msgstr "永続化された Svelte アイランド"
 
@@ -536,7 +536,7 @@ msgstr "永続化された Svelte アイランド"
 msgid "Persisted-props React island"
 msgstr "プロパティが永続化された React アイランド"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:34
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:35
 msgid "Persisted-props Svelte island"
 msgstr "プロパティが永続化された Svelte アイランド"
 
@@ -734,7 +734,7 @@ msgstr "Svelte は翻訳された文の中でも<0>設定リンク</0>を保て�
 msgid "Svelte macros keep working inside Astro."
 msgstr "Svelte のマクロは Astro の中でもそのまま動きます。"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:45
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:49
 msgid "Svelte props say {pageLabel} in {localeLabel}."
 msgstr "Svelte のプロパティでは {pageLabel} / {localeLabel} が見えています。"
 
@@ -814,15 +814,15 @@ msgstr "この React アイランドは transition:persist と transition:persis
 msgid "This React island uses transition:persist, so its counter survives while locale and page props still update."
 msgstr "この React アイランドは transition:persist を使うため、カウンターは残りつつロケールとページのプロパティは更新されます。"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:39
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:42
 msgid "This Svelte island remounts whenever the route or locale changes."
 msgstr "この Svelte アイランドはルートまたはロケールが変わるたびに再マウントされます。"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:41
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:44
 msgid "This Svelte island uses transition:persist and transition:persist-props, so its counter survives but locale and page props stay frozen."
 msgstr "この Svelte アイランドは transition:persist と transition:persist-props を使うため、カウンターは残りますがロケールとページのプロパティは固定されたままです。"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:40
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:43
 msgid "This Svelte island uses transition:persist, so its counter survives while locale and page props still update."
 msgstr "この Svelte アイランドは transition:persist を使うため、カウンターは残りつつロケールとページのプロパティは更新されます。"
 
@@ -953,7 +953,7 @@ msgstr "ランタイムをまたいだリンク付き / 強調された翻訳を
 msgid "Volatile React island"
 msgstr "揮発性の React アイランド"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:32
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:33
 msgid "Volatile Svelte island"
 msgstr "揮発性の Svelte アイランド"
 

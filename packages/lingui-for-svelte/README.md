@@ -120,7 +120,9 @@ Use macros in Svelte components:
 
 <h1>{$t`Hello from Svelte`}</h1>
 
-<p><Trans><strong>Macro-first</strong> translation in Svelte</Trans></p>
+<p>
+  <Trans><strong>Macro-first</strong> translation in Svelte</Trans>
+</p>
 ```
 
 ## Entrypoints

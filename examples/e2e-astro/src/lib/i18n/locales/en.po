@@ -88,7 +88,7 @@ msgstr "{count, plural, one {# localized Svelte example} other {# localized Svel
 msgid "{count} React clicks"
 msgstr "{count} React clicks"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:59
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:63
 msgid "{count} Svelte clicks"
 msgstr "{count} Svelte clicks"
 
@@ -390,7 +390,7 @@ msgid "Imported review digest: <0/>"
 msgstr "Imported review digest: <0/>"
 
 #: src/components/react/ReactTransitionCounterIsland.tsx:57
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:53
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:57
 msgid "Increment"
 msgstr "Increment"
 
@@ -528,7 +528,7 @@ msgstr "Persisted islands can keep state while still reflecting a new locale."
 msgid "Persisted React island"
 msgstr "Persisted React island"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:33
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:34
 msgid "Persisted Svelte island"
 msgstr "Persisted Svelte island"
 
@@ -536,7 +536,7 @@ msgstr "Persisted Svelte island"
 msgid "Persisted-props React island"
 msgstr "Persisted-props React island"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:34
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:35
 msgid "Persisted-props Svelte island"
 msgstr "Persisted-props Svelte island"
 
@@ -734,7 +734,7 @@ msgstr "Svelte keeps the <0>settings link</0> inside a translated sentence."
 msgid "Svelte macros keep working inside Astro."
 msgstr "Svelte macros keep working inside Astro."
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:45
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:49
 msgid "Svelte props say {pageLabel} in {localeLabel}."
 msgstr "Svelte props say {pageLabel} in {localeLabel}."
 
@@ -814,15 +814,15 @@ msgstr "This React island uses transition:persist and transition:persist-props, 
 msgid "This React island uses transition:persist, so its counter survives while locale and page props still update."
 msgstr "This React island uses transition:persist, so its counter survives while locale and page props still update."
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:39
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:42
 msgid "This Svelte island remounts whenever the route or locale changes."
 msgstr "This Svelte island remounts whenever the route or locale changes."
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:41
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:44
 msgid "This Svelte island uses transition:persist and transition:persist-props, so its counter survives but locale and page props stay frozen."
 msgstr "This Svelte island uses transition:persist and transition:persist-props, so its counter survives but locale and page props stay frozen."
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:40
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:43
 msgid "This Svelte island uses transition:persist, so its counter survives while locale and page props still update."
 msgstr "This Svelte island uses transition:persist, so its counter survives while locale and page props still update."
 
@@ -953,7 +953,7 @@ msgstr "Verify linked and emphasized translations across runtimes."
 msgid "Volatile React island"
 msgstr "Volatile React island"
 
-#: src/components/svelte/SvelteTransitionCounterIsland.svelte:32
+#: src/components/svelte/SvelteTransitionCounterIsland.svelte:33
 msgid "Volatile Svelte island"
 msgstr "Volatile Svelte island"
 
