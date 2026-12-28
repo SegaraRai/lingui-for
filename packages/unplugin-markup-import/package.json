@@ -46,8 +46,8 @@
     "./package.json": "./package.json"
   },
   "dependencies": {
-    "@typescript-eslint/typescript-estree": "^8.74.0",
-    "magic-string": "^1.4.5",
+    "@typescript-eslint/typescript-estree": "^8.77.0",
+    "magic-string": "^1.5.3",
     "svelte": "catalog:dep",
     "unplugin": "catalog:dep"
   },
